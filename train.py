@@ -20,7 +20,7 @@ print(f"Data loaded. Features shape: {X.shape}, Target shape: {y.shape}")
 
 # Split the data into 70% training and 30% testing
 X_train, X_test, y_train, y_test = train_test_split(
-    X, y, test_size=0.3, random_state=42, stratify=y
+    X, y, train_size=0.7, test_size=0.3, random_state=42, stratify=y
 )
 print(f"Data split. Train size: {X_train.shape[0]}, Test size: {X_test.shape[0]}")
 

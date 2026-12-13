@@ -20,13 +20,13 @@ X, y = faces.data, faces.target
 
 # Split the data using the *same* parameters as in train.py
 X_train, X_test, y_train, y_test = train_test_split(
-    X, y, test_size=0.3, random_state=42, stratify=y
+    X, y, train_size=0.7, test_size=0.3, random_state=42, stratify=y
 )
 print("Test data loaded.")
 
 # Load the saved model
 print(f"Loading model from {MODEL_PATH}...")
-model = joblib.load(MODEL_PATH) # <-- Loads from the correct path
+model = joblib.load(MODEL_PATH)
 print("Model loaded.")
 
 # Compute accuracy on the test set
